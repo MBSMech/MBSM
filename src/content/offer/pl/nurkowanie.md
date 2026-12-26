@@ -3,12 +3,12 @@ lang: pl
 key: diving
 url: nurkowanie
 title: "Kurs nurkowy Open Water Diver (OWD) SSI"
-summary: "Podstawowy kurs nurkowania z międzynarodowym certyfikatem SSI: teoria, zajęcia na basenie i nurkowania w wodach otwartych."
+summary: "Podstawowy kurs nurkowania z międzynarodowym certyfikatem SSI: teoria w naszej bazie, zajęcia na basenie i nurkowania w wodach otwartych."
 group: training
 album: 2026-09-kurs-nurkowy-owd
 photo: 9
 audience: "Młodzież i dorośli od 10 lat, także bez doświadczenia w nurkowaniu"
-where: "Basen: Akademickie Centrum Sportowe AMW, ul. Grudzińskiego 1, Gdynia. Wody otwarte: Zatoka Gdańska i Jezioro Białe koło Kartuz"
+where: "Teoria: baza MBSM, ul. Nadmorska 36, Mechelinki. Basen: Akademickie Centrum Sportowe AMW, ul. Grudzińskiego 1, Gdynia. Wody otwarte: Zatoka Gdańska i Jezioro Białe koło Kartuz"
 order: 3
 ---
 
@@ -16,7 +16,7 @@ Nauczysz się bezpiecznie nurkować z partnerem i poznasz podwodny świat. Kurs 
 
 ## Plan kursu
 
-- **Teoria:** 6 części, z materiałami w aplikacji MySSI.
+- **Teoria:** 6 części w naszej bazie, z materiałami w aplikacji MySSI.
 - **Basen:** 6 zajęć na basenie nurkowym z ruchomym dnem, o głębokości do 4,5 m.
 - **Wody otwarte:** 4 nurkowania, najgłębsze do 18 m.
 

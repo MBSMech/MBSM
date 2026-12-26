@@ -3,12 +3,12 @@ lang: en
 key: diving
 url: diving
 title: "Open Water Diver (OWD) SSI course"
-summary: "An entry-level scuba diving course with an international SSI certificate: theory, pool sessions and open water dives."
+summary: "An entry-level scuba diving course with an international SSI certificate: theory at our base, pool sessions and open water dives."
 group: training
 album: 2026-09-kurs-nurkowy-owd
 photo: 9
 audience: "Young people and adults aged 10 and over, including complete beginners"
-where: "Pool: Akademickie Centrum Sportowe AMW (Naval Academy sports centre), ul. Grudzińskiego 1, Gdynia. Open water: Bay of Gdańsk and Lake Białe near Kartuzy"
+where: "Theory: MBSM base, ul. Nadmorska 36, Mechelinki. Pool: Akademickie Centrum Sportowe AMW (Naval Academy sports centre), ul. Grudzińskiego 1, Gdynia. Open water: Bay of Gdańsk and Lake Białe near Kartuzy"
 order: 3
 ---
 
@@ -16,7 +16,7 @@ You will learn to dive safely with a buddy and discover the underwater world. Th
 
 ## Course plan
 
-- **Theory:** 6 sections, with study materials in the MySSI app.
+- **Theory:** 6 sections at our base, with study materials in the MySSI app.
 - **Pool:** 6 sessions in a diving pool with a movable floor, up to 4.5 m deep.
 - **Open water:** 4 dives, the deepest to 18 m.
 
