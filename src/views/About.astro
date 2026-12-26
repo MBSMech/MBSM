@@ -4,6 +4,7 @@ import { Image, getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import Base from '../layouts/Base.astro';
 import Folder from '../components/Folder.astro';
+import FileList from '../components/FileList.astro';
 import { t, route, asset, formatPartialDate, docsLabel, type Lang } from '../i18n/ui';
 import { org, board } from '../site';
 import { reportYears, officialDocuments, references } from '../documents';
@@ -13,7 +14,6 @@ import hangar from '../assets/about/hangar.jpg';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const other: Lang = lang === 'pl' ? 'en' : 'pl';
-const pdf = lang === 'pl' ? 'PDF' : 'PDF, in Polish';
 const reports = [
   ...reportYears.map((y) => ({ href: asset(`/dokumenty/sprawozdanie-${y}.pdf`), label: `${t(lang, 'about.report')} ${y}` })),
   { href: asset('/dokumenty/statut.pdf'), label: t(lang, 'about.statute') },
@@ -68,14 +68,7 @@ const photos = lang === 'pl'
       <p>{t(lang, 'about.docsHint')}</p>
       <div class="folders">
         <Folder title={t(lang, 'about.reports')} count={docsLabel(reports.length, lang)} color="navy" icon="report">
-          <ul class="plain files">
-            {reports.map((d) => (
-              <li><a href={d.href}>
-                <svg viewBox="0 0 32 40" aria-hidden="true" focusable="false"><path d="M3 2h18l8 8v28H3z" fill="#fff" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" /><path d="M21 2v8h8" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" /><rect y="19" width="26" height="12" rx="2" fill="#b91c1c" /><text x="13" y="28.2" text-anchor="middle" font-size="9" font-weight="800" fill="#fff" font-family="Arial, sans-serif">PDF</text></svg>
-                <span>{d.label} <small>({pdf})</small></span>
-              </a></li>
-            ))}
-          </ul>
+          <FileList files={reports} lang={lang} />
         </Folder>
         <Folder title={t(lang, 'about.refs')} count={docsLabel(refs.length, lang)} color="orange" icon="award">
           <ul class="plain refs">
@@ -117,11 +110,6 @@ const photos = lang === 'pl'
   address { font-style: normal; background: var(--sky); border-radius: var(--radius); padding: 1.25rem; }
   @media (min-width: 60rem) { .cols { grid-template-columns: minmax(0, 1fr) 24rem; } aside { padding-top: 2.75rem; } }
   .folders { display: grid; gap: 1.5rem; }
-  .files { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
-  .files a { display: flex; align-items: center; gap: 0.85rem; padding: 0.55rem 0.75rem; border-radius: 8px; font-weight: 700; color: var(--navy); }
-  .files a:hover { background: var(--sky); }
-  .files svg { width: 1.9rem; flex: none; }
-  .files small { font-weight: 400; color: var(--muted); }
   .refs { display: grid; gap: 1.5rem 2.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); }
   .refs li { display: flex; gap: 1.25rem; align-items: flex-start; }
   .refs li { border-bottom: 1px solid #cbd5e1; padding-bottom: 1.5rem; }

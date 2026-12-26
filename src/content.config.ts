@@ -72,6 +72,8 @@ const offer = defineCollection({
     /** Zdjęcie z galerii: nazwa albumu + numer zdjęcia (od 0). */
     album: z.string().optional(),
     photo: z.number().int().min(0).default(0),
+    /** Dokumenty PDF w folderze na dole strony. Plik: public/dokumenty/<file> */
+    documents: z.array(z.object({ file: z.string(), label: z.string() })).default([]),
     order: z.number().default(100),
   }),
 });

@@ -10,6 +10,10 @@ Na dole strony „O nas” są dwa rozwijane foldery. Ich zawartość jest w `sr
 1. PDF zapisz w `public/dokumenty/`.
 2. Dopisz pozycję w `officialDocuments`: `file`, `date` i `label` w PL i EN. Pojawi się pod statutem.
 
+## Dokumenty na stronie szkolenia
+1. PDF zapisz w `public/dokumenty/`.
+2. W pliku szkolenia (`src/content/offer/pl/` i `en/`) dopisz pole `documents`: lista z `file` i `label`. Na dole strony pojawi się folder „Dokumenty kursu”.
+
 ## Nowe referencje, podziękowanie lub wyróżnienie
 1. Skan lub zdjęcie (jpg/png) zapisz w `src/assets/references/RRRR-MM-od-kogo.jpg`.
 2. Dopisz pozycję w `references`: `date` (RRRR-MM-DD, RRRR-MM albo RRRR), `from` (od kogo), `text` (cytat lub jedno zdanie), `alt` (co widać). Teksty w PL i EN.

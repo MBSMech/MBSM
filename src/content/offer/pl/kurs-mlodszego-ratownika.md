@@ -10,6 +10,15 @@ photo: 1
 audience: "Dzieci i młodzież od 12 lat, dobrze pływające, z kartą pływacką"
 when: "Termin wkrótce w kalendarzu"
 where: "Teoria: baza MBSM, ul. Nadmorska 36, Mechelinki. Praktyka: plaża w Mechelinkach i Zatoka Gdańska"
+documents:
+  - file: regulamin-kursu-mr.pdf
+    label: "Regulamin kursu, edycja 2026"
+  - file: harmonogram-kursu-mr.pdf
+    label: "Harmonogram szkolenia (Moduł I)"
+  - file: karta-zgloszenia-kurs-mr.pdf
+    label: "Karta zgłoszenia uczestnika"
+  - file: karta-umiejetnosci-mr.pdf
+    label: "Karta umiejętności (Moduł I)"
 order: 2
 ---
 
@@ -58,5 +67,3 @@ Egzamin ma część teoretyczną i praktyczną. Możesz do niego podejść, jeś
 ## Co daje kurs
 
 Po zdanym egzaminie możesz uzyskać stopień Młodszy Ratownik WOPR.
-
-Szczegółowe zasady poprzedniej edycji: [regulamin kursu 2026 (PDF)](/dokumenty/regulamin-kursu-mr.pdf).
