@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import { render, type CollectionEntry } from 'astro:content';
-import { t, route, type Lang } from '../i18n/ui';
+import Folder from '../components/Folder.astro';
+import FileList from '../components/FileList.astro';
+import { t, route, asset, docsLabel, type Lang } from '../i18n/ui';
 import { Image } from 'astro:assets';
 import { translationOf, offerPhoto, photoAlt } from '../content/helpers';
 interface Props { item: CollectionEntry<'offer'> }
@@ -31,10 +33,20 @@ const pic = await offerPhoto(item);
       {d.cost && <><dt>{t(lang, 'offer.cost')}</dt><dd>{d.cost}</dd></>}
     </dl>
     <Content />
+    {d.documents.length > 0 && (
+      <section class="offer-docs" aria-labelledby="dokumenty">
+        <h2 id="dokumenty">{t(lang, 'offer.docs')}</h2>
+        <p>{t(lang, 'offer.docsHint')}</p>
+        <Folder title={t(lang, 'offer.docsFolder')} count={docsLabel(d.documents.length, lang)} color="navy" icon="report">
+          <FileList files={d.documents.map((f) => ({ href: asset(`/dokumenty/${f.file}`), label: f.label }))} lang={lang} />
+        </Folder>
+      </section>
+    )}
     <p><a class="btn" href={route(lang, 'contact')}>{t(lang, 'offer.ask')}</a></p>
   </article>
 </Base>
 <style>
+  .offer-docs { margin-bottom: 2rem; }
   .offer-photo { margin: 0 0 1.5rem; }
   .offer-photo img { width: 100%; height: auto; border-radius: var(--radius); }
   .offer-photo figcaption { margin-top: 0.4rem; font-weight: 700; }

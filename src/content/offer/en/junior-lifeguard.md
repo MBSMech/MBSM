@@ -10,6 +10,15 @@ photo: 1
 audience: "Children and young people aged 12 and over who swim well and hold a swimming card"
 when: "Date coming soon in the calendar"
 where: "Theory: MBSM base, ul. Nadmorska 36, Mechelinki. Practice: Mechelinki beach and the Bay of Gdańsk"
+documents:
+  - file: regulamin-kursu-mr.pdf
+    label: "Course rules, 2026 edition"
+  - file: harmonogram-kursu-mr.pdf
+    label: "Training schedule (Module I)"
+  - file: karta-zgloszenia-kurs-mr.pdf
+    label: "Participant application form"
+  - file: karta-umiejetnosci-mr.pdf
+    label: "Skills checklist (Module I)"
 order: 2
 ---
 
@@ -58,5 +67,3 @@ The exam has a theory part and a practical part. You can take it if you attend t
 ## What the course gives you
 
 After passing the exam you can obtain the WOPR Junior Lifeguard grade.
-
-Detailed rules of the previous edition: [2026 course rules (PDF, in Polish)](/dokumenty/regulamin-kursu-mr.pdf).
