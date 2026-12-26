@@ -10,7 +10,7 @@ photo: 0
 audience: "Teenagers aged 14 and over and adults, including complete beginners"
 when: "From spring 2027, Wednesday to Saturday, exam on Saturday afternoon"
 where: "Theory: MBSM base, ul. Nadmorska 36, Mechelinki. Practice: Bay of Gdańsk near Mechelinki"
-order: 4
+order: 5
 ---
 
 You will learn to handle a motorboat safely and prepare for the Polish motorboat helmsman exam (sternik motorowodny). Practical sessions take place at sea, in the waters near Mechelinki.

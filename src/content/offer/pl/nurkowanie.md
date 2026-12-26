@@ -9,7 +9,7 @@ album: 2026-09-kurs-nurkowy-owd
 photo: 9
 audience: "Młodzież i dorośli od 10 lat, także bez doświadczenia w nurkowaniu"
 where: "Teoria: baza MBSM, ul. Nadmorska 36, Mechelinki. Basen: Akademickie Centrum Sportowe AMW, ul. Grudzińskiego 1, Gdynia. Wody otwarte: Zatoka Gdańska i Jezioro Białe koło Kartuz"
-order: 3
+order: 4
 ---
 
 Nauczysz się bezpiecznie nurkować z partnerem i poznasz podwodny świat. Kurs prowadzimy według programu SSI (Scuba Schools International). Doświadczenie w nurkowaniu nie jest potrzebne.
