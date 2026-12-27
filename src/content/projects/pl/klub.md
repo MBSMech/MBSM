@@ -12,7 +12,7 @@ funding: "Ministerstwo Sportu i Turystyki"
 fundingUrl: "https://www.gov.pl/web/sport"
 cover: ../../../assets/projects/klub.jpg
 coverAlt: "Dzieci w czepkach ćwiczą na basenie z żółtymi bojami ratowniczymi"
-order: 1
+order: 2
 ---
 
 Dofinansowano ze Środków Funduszu Rozwoju Kultury Fizycznej, których dysponentem jest Minister Sportu i Turystyki.

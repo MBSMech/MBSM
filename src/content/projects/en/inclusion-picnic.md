@@ -12,7 +12,7 @@ period: "August 2026"
 audience: "Children and young people with disabilities, their families and carers"
 funding: "Municipality of Kosakowo"
 fundingUrl: "https://gminakosakowo.pl"
-order: 3
+order: 4
 ---
 
 In August 2026 our base hosted the inclusion picnic “Everyone different, everyone equal”. We met by the hangar in Mechelinki, ul. Nadmorska 36.
