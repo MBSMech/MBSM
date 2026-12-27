@@ -12,7 +12,7 @@ period: "Sierpień 2026"
 audience: "Seniorzy i dzieci z niepełnosprawnościami"
 funding: "Ministerstwo Sportu i Turystyki"
 fundingUrl: "https://www.gov.pl/web/sport"
-order: 3
+order: 5
 ---
 
 Projekt „Aktywna Integracja Wodna Mechelinki 2026” realizowany jest przy dofinansowaniu ze środków Ministerstwa Sportu i Turystyki.

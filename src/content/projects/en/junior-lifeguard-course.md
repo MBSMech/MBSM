@@ -12,7 +12,7 @@ period: "June 2026"
 audience: "Strong swimmers aged 12+ from Kosakowo municipality"
 funding: "Municipality of Kosakowo"
 fundingUrl: "https://gminakosakowo.pl"
-order: 5
+order: 6
 ---
 
 Public task co-funded by the Municipality of Kosakowo through an open call for proposals for non-governmental organisations.

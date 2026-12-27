@@ -12,7 +12,7 @@ period: "August 2026"
 audience: "Seniors and children with disabilities"
 funding: "Ministry of Sport and Tourism of Poland"
 fundingUrl: "https://www.gov.pl/web/ministry-of-sports-and-tourism"
-order: 3
+order: 5
 ---
 
 The “Active Water Inclusion Mechelinki 2026” project is co-funded by the Ministry of Sport and Tourism of Poland.

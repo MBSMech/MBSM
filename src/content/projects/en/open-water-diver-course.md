@@ -13,7 +13,7 @@ audience: "Future divers, including pupils of uniformed-services classes"
 funding: "Ministry of National Defence"
 fundingUrl: "https://www.gov.pl/web/obrona-narodowa"
 partners: ["“KRS Formoza” Soldiers' Association (organiser)"]
-order: 7
+order: 2
 ---
 
 This public task is co-funded from the state budget through a grant awarded by the Polish Ministry of National Defence.
