@@ -12,7 +12,7 @@ period: "Sierpień 2026"
 audience: "Dzieci i młodzież z niepełnosprawnościami"
 funding: "Urząd Marszałkowski Województwa Pomorskiego"
 fundingUrl: "https://pomorskie.eu/urzad-marszalkowski-wojewodztwa-pomorskiego/"
-order: 2
+order: 4
 ---
 
 Projekt zrealizowany dla Stowarzyszenia „Dlaczego NIE”, które otrzymało dofinansowanie z Urzędu Marszałkowskiego Województwa Pomorskiego.

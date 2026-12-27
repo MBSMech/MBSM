@@ -12,7 +12,7 @@ period: "August 2026"
 audience: "Children and young people with disabilities"
 funding: "Marshal’s Office of the Pomorskie Voivodeship"
 fundingUrl: "https://pomorskie.eu/urzad-marszalkowski-wojewodztwa-pomorskiego/"
-order: 2
+order: 4
 ---
 
 Delivered for the “Dlaczego NIE” association, which received funding from the Marshal’s Office of the Pomorskie Voivodeship.
