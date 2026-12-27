@@ -188,18 +188,14 @@ const hero = Object.values(heroFiles)[0]?.default;
   .news-card:hover h3 a { text-decoration: underline; }
   .partners { background: var(--sky); }
   .partners-row { display: grid; gap: 2rem; align-items: center; }
-  /* loga: 4 w górnej linii (na telefonie 2 × 2), pod nimi 3 wyśrodkowane */
-  .logos { display: grid; grid-template-columns: repeat(8, minmax(0, 6rem)); gap: 1rem; }
-  .logos li { grid-column: span 2; }
-  .logos li:nth-child(5) { grid-column: 2 / span 2; }
+  /* loga: 4 w górnej linii, 4 w dolnej (na telefonie po 2 w rzędzie) */
+  .logos { display: grid; grid-template-columns: repeat(4, minmax(0, 12rem)); gap: 1rem; }
   .logo { display: flex; align-items: center; justify-content: center; height: 100%; padding: 0.75rem 1rem; background: #fff; border-radius: 8px; transition: box-shadow 0.15s; }
   a.logo:hover { box-shadow: 0 4px 14px rgb(10 45 94 / 0.18); }
   .logos img { display: block; width: auto; height: auto; max-width: 100%; max-height: 44px; }
   .logos li:nth-child(n + 5) img { max-height: 96px; }
   @media (max-width: 40rem) {
-    .logos { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.75rem; }
-    .logos li { grid-column: span 3; }
-    .logos li:nth-child(n + 5) { grid-column: span 2; }
+    .logos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
     .logos li:nth-child(n + 5) .logo { padding: 0.5rem; }
     .logos img { max-height: 40px; }
   }
