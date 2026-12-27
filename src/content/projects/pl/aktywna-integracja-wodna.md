@@ -8,7 +8,7 @@ cover: ../../../assets/projects/aktywni-lokalnie.jpg
 coverAlt: "Uczestnicy w kamizelkach ratunkowych pływają kajakami po Zatoce przy molo"
 summary: "Projekt „Aktywni Lokalnie”: zajęcia wodne dla seniorów i dzieci z niepełnosprawnościami."
 status: current
-period: "2026"
+period: "Sierpień 2026"
 audience: "Seniorzy i dzieci z niepełnosprawnościami"
 funding: "Ministerstwo Sportu i Turystyki"
 fundingUrl: "https://www.gov.pl/web/sport"
