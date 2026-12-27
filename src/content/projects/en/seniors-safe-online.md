@@ -6,7 +6,7 @@ title: "Seniors – Safe Online"
 short: "Seniors – Safe Online"
 summary: "Free cybersecurity workshops for older residents of the Kosakowo municipality. Seven practical sessions for each group."
 cover: ../../../assets/projects/seniorzy-bezpieczni-w-sieci.jpg
-coverAlt: "Graphic: a shield with a tick on a navy background"
+coverAlt: "Older adults sit at white tables, listening to the instructor. Handouts, mugs and phones lie on the tables."
 status: current
 period: "November 2026 – January 2027"
 audience: "Residents of the Kosakowo municipality aged 55 and over"

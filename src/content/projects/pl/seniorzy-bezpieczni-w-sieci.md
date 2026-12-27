@@ -6,7 +6,7 @@ title: "Seniorzy – bezpieczni w sieci"
 short: "Seniorzy – bezpieczni w sieci"
 summary: "Bezpłatne warsztaty z cyberbezpieczeństwa dla seniorów z gminy Kosakowo. Siedem praktycznych spotkań dla każdej grupy."
 cover: ../../../assets/projects/seniorzy-bezpieczni-w-sieci.jpg
-coverAlt: "Grafika: tarcza ze znakiem potwierdzenia na granatowym tle"
+coverAlt: "Seniorzy siedzą przy białych stołach i słuchają prowadzącego. Na stołach leżą materiały, kubki i telefony."
 status: current
 period: "Listopad 2026 – styczeń 2027"
 audience: "Mieszkańcy gminy Kosakowo, którzy ukończyli 55 lat"
