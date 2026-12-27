@@ -2,7 +2,7 @@
 lang: en
 key: first-aid
 url: first-aid
-title: "BASIC LIFE SUPPORT (BLS) | PROVIDER"
+title: "Basic Life Support (BLS) | Provider"
 summary: "A course in basic life-saving skills: CPR, using an AED defibrillator and helping someone who is choking."
 group: training
 album: 2026-05-warsztaty-pierwszej-pomocy

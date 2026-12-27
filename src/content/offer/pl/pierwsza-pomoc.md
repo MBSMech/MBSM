@@ -2,7 +2,7 @@
 lang: pl
 key: first-aid
 url: pierwsza-pomoc
-title: "BASIC LIFE SUPPORT (BLS) | PROVIDER"
+title: "Basic Life Support (BLS) | Provider"
 summary: "Kurs podstawowych zabiegów ratujących życie: resuscytacja, użycie defibrylatora AED i pomoc przy zadławieniu."
 group: training
 album: 2026-05-warsztaty-pierwszej-pomocy
