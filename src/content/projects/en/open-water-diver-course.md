@@ -8,7 +8,7 @@ summary: "Training for the international SSI Open Water Diver certificate, run w
 cover: ../../../assets/projects/kurs-nurkowania-owd.jpg
 coverAlt: "Eleven course participants and instructors in diving suits standing in the shallow water of a lake"
 status: current
-period: "2026"
+period: "July – October 2026"
 audience: "Future divers, including pupils of uniformed-services classes"
 funding: "Ministry of National Defence"
 fundingUrl: "https://www.gov.pl/web/obrona-narodowa"

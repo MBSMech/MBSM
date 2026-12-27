@@ -8,7 +8,7 @@ summary: "Szkolenie na międzynarodowe uprawnienia płetwonurka SSI Open Water D
 cover: ../../../assets/projects/kurs-nurkowania-owd.jpg
 coverAlt: "Jedenastu uczestników i instruktorów kursu w skafandrach nurkowych stoi w płytkiej wodzie jeziora"
 status: current
-period: "2026"
+period: "Lipiec – październik 2026"
 audience: "Przyszli płetwonurkowie, w tym uczniowie klas mundurowych (OPW)"
 funding: "Ministerstwo Obrony Narodowej"
 fundingUrl: "https://www.gov.pl/web/obrona-narodowa"

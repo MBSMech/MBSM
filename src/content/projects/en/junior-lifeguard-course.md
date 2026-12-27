@@ -8,7 +8,7 @@ summary: "Free water rescue training for children and young people from Kosakowo
 cover: ../../../assets/projects/kurs-mlodszego-ratownika.jpg
 coverAlt: "Course participants swimming front crawl with yellow safety buoys beside the Mechelinki pier"
 status: current
-period: "2026"
+period: "June 2026"
 audience: "Strong swimmers aged 12+ from Kosakowo municipality"
 funding: "Municipality of Kosakowo"
 fundingUrl: "https://gminakosakowo.pl"

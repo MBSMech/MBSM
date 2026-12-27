@@ -6,7 +6,7 @@ title: "First aid workshops"
 short: "First aid"
 summary: "Free first aid workshops for residents of Kosakowo municipality. Third edition in 2026."
 status: current
-period: "2024–2026"
+period: "May 2026"
 audience: "Residents of Kosakowo municipality"
 funding: "Municipality of Kosakowo"
 fundingUrl: "https://gminakosakowo.pl"

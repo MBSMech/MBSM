@@ -6,7 +6,7 @@ title: "Warsztaty pierwszej pomocy"
 short: "Pierwsza pomoc"
 summary: "Bezpłatne warsztaty pierwszej pomocy dla mieszkańców gminy Kosakowo. III edycja w 2026 roku."
 status: current
-period: "2024–2026"
+period: "Maj 2026"
 audience: "Mieszkańcy gminy Kosakowo"
 funding: "Gmina Kosakowo"
 fundingUrl: "https://gminakosakowo.pl"

@@ -6,7 +6,7 @@ title: "KLUB – Sport water rescue"
 short: "KLUB project"
 summary: "Regular sport water rescue training for children and young people."
 status: current
-period: "2026"
+period: "September – November 2026"
 audience: "Children and young people"
 funding: "Ministry of Sport and Tourism of Poland"
 fundingUrl: "https://www.gov.pl/web/ministry-of-sports-and-tourism"
