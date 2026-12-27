@@ -9,7 +9,7 @@ album: 2026-09-kurs-nurkowy-owd
 photo: 9
 audience: "Young people and adults aged 10 and over, including complete beginners"
 where: "Theory: MBSM base, ul. Nadmorska 36, Mechelinki. Pool: Akademickie Centrum Sportowe AMW (Naval Academy sports centre), ul. Grudzińskiego 1, Gdynia. Open water: Bay of Gdańsk and Lake Białe near Kartuzy"
-order: 3
+order: 4
 ---
 
 You will learn to dive safely with a buddy and discover the underwater world. The course follows the SSI (Scuba Schools International) programme. You do not need any diving experience.

@@ -10,7 +10,7 @@ photo: 0
 audience: "Młodzież od 14 lat i dorośli, także bez doświadczenia na wodzie"
 when: "Od wiosny 2027, od środy do soboty, egzamin w sobotę po południu"
 where: "Teoria: baza MBSM, ul. Nadmorska 36, Mechelinki. Praktyka: Zatoka Gdańska w rejonie Mechelinek"
-order: 4
+order: 5
 ---
 
 Nauczysz się bezpiecznie prowadzić łódź motorową i przygotujesz się do egzaminu na patent sternika motorowodnego. Praktyka odbywa się na morzu, w rejonie Mechelinek.
