@@ -42,6 +42,7 @@ const photos = lang === 'pl'
             <div>
               <h3>{b.name}</h3>
               <p class="role">{b.role[lang]}</p>
+              {b.phone && <p><a href={`tel:${b.phone.replace(/\s/g, '')}`}>{b.phone}</a></p>}
               <p><a href={`mailto:${b.email}`}>{b.email.split('@')[0]}@<wbr />{b.email.split('@')[1]}</a></p>
               <p><a href={b.facebook} aria-label={`Facebook: ${b.name}`}>Facebook</a></p>
             </div>
