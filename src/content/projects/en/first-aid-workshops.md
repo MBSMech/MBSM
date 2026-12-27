@@ -12,7 +12,7 @@ funding: "Municipality of Kosakowo"
 fundingUrl: "https://gminakosakowo.pl"
 cover: ../../../assets/projects/pierwsza-pomoc.jpg
 coverAlt: "Training room set up for a workshop: CPR manikins on mats"
-order: 7
+order: 8
 ---
 
 Public task co-funded by the Municipality of Kosakowo through an open call for proposals for non-governmental organisations.

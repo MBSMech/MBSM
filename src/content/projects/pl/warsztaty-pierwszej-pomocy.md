@@ -12,7 +12,7 @@ funding: "Gmina Kosakowo"
 fundingUrl: "https://gminakosakowo.pl"
 cover: ../../../assets/projects/pierwsza-pomoc.jpg
 coverAlt: "Sala szkoleniowa przygotowana do warsztatów: fantomy do resuscytacji na matach"
-order: 7
+order: 8
 ---
 
 Zadanie publiczne współfinansowane ze środków Gminy Kosakowo w ramach otwartego konkursu ofert dla organizacji pozarządowych.

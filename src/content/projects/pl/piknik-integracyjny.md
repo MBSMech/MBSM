@@ -12,7 +12,7 @@ period: "Sierpień 2026"
 audience: "Dzieci i młodzież z niepełnosprawnościami, ich rodziny i opiekunowie"
 funding: "Gmina Kosakowo"
 fundingUrl: "https://gminakosakowo.pl"
-order: 3
+order: 4
 ---
 
 W sierpniu 2026 roku w naszej bazie odbył się Piknik Integracyjny „Każdy inny, wszyscy równi”. Spotkaliśmy się przy hangarze w Mechelinkach, ul. Nadmorska 36.
