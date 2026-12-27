@@ -13,7 +13,7 @@ audience: "Przyszli płetwonurkowie, w tym uczniowie klas mundurowych (OPW)"
 funding: "Ministerstwo Obrony Narodowej"
 fundingUrl: "https://www.gov.pl/web/obrona-narodowa"
 partners: ["Stowarzyszenie Żołnierzy „KRS Formoza” (organizator)"]
-order: 6
+order: 7
 ---
 
 Zadanie publiczne jest współfinansowane ze środków budżetu państwa w ramach dotacji udzielonej przez Ministerstwo Obrony Narodowej.

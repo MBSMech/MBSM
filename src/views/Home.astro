@@ -13,7 +13,7 @@ const { lang } = Astro.props;
 const other: Lang = lang === 'pl' ? 'en' : 'pl';
 const posts = (await postsFor(lang)).slice(0, 3);
 const events = await calendarEvents(lang);
-const projects = (await projectsFor(lang)).filter((p) => p.data.status === 'current').slice(0, 5);
+const projects = (await projectsFor(lang)).filter((p) => p.data.status === 'current').slice(0, 6);
 // Projekt bez własnego zdjęcia dostaje okładkę najnowszego wpisu o nim (wpisy PL, bo EN jest mniej).
 const plPosts = await postsFor('pl');
 const coverFor = (key: string) => plPosts.find((p) => p.data.project === key && p.data.cover)?.data.cover;
@@ -162,7 +162,9 @@ const hero = Object.values(heroFiles)[0]?.default;
   @media (min-width: 56rem) { .ring { width: 4.5rem; height: 4.5rem; font-size: 2.2rem; } }
   .waves { background: linear-gradient(180deg, var(--sky), #fff 60%); }
   .tiles { display: grid; gap: 0.75rem; grid-template-columns: repeat(2, 1fr); }
-  @media (min-width: 40rem) { .tiles { grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); } }
+  /* 6 kafelków: 2, 3 albo 6 w rzędzie, żeby żaden nie został sam */
+  @media (min-width: 40rem) { .tiles { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 72rem) { .tiles { grid-template-columns: repeat(6, 1fr); } }
   .tile { position: relative; display: block; border-radius: var(--radius); overflow: hidden; color: #fff; text-decoration: none; aspect-ratio: 6 / 5; }
   .tile img, .tile .ph { width: 100%; height: 100%; object-fit: cover; aspect-ratio: auto; display: block; }
   .tile-label { position: absolute; inset: auto 0 0 0; display: flex; justify-content: space-between; align-items: end; gap: 0.5rem; padding: 2rem 0.75rem 0.75rem; font-weight: 800; font-size: clamp(0.85rem, 2.5vw, 1rem); line-height: 1.2; background: linear-gradient(transparent, rgba(7,29,66,0.9)); }

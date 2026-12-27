@@ -7,6 +7,7 @@ date: 2026-08-29
 lead: "Piknik Integracyjny w naszej bazie – „KAŻDY INNY, WSZYSCY RÓWNI” Serdecznie zapraszamy dzieci i młodzież z niepełnosprawnościami oraz ich rodziny i opiekunów na wyjątkowy dzień pełen zabawy, integracji i wspólnego spędzania czasu!"
 cover: ../../../assets/posts/piknik-integracyjny-kazdy-inny-wszyscy-rowni/01.jpg
 coverAlt: "Zdjęcie do wpisu: Piknik integracyjny „Każdy inny, wszyscy równi”"
+project: inclusion-picnic
 tags: ["Aktualności"]
 facebook: false
 ---
@@ -15,7 +16,7 @@ Piknik Integracyjny w naszej bazie – „KAŻDY INNY, WSZYSCY RÓWNI”
 
 Serdecznie zapraszamy dzieci i młodzież z niepełnosprawnościami oraz ich rodziny i opiekunów na wyjątkowy dzień pełen zabawy, integracji i wspólnego spędzania czasu!
 
-Mechelinki przy hangarze – Nadmorska 34
+Mechelinki przy hangarze – Nadmorska 36
 
 Startujemy o godzinie 11:00
 
