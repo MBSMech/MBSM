@@ -21,9 +21,11 @@ jobs:
         with:
           name: dist
           path: dist
+          include-hidden-files: true # .htaccess
 
-  # Wdrożenie na serwer stowarzyszenia przez SSH (rsync).
+  # Wdrożenie na hosting IQhost przez SSH (rsync).
   # Wymaga sekretów repozytorium: DEPLOY_HOST, DEPLOY_USER, DEPLOY_PATH, DEPLOY_SSH_KEY.
+  # DEPLOY_PATH to domains/<domena>/public_html – pliki spoza dist/ są tam usuwane.
   # Bez nich krok jest pomijany.
   deploy:
     needs: build
@@ -46,7 +48,7 @@ jobs:
           DEST: ${{ secrets.DEPLOY_PATH }}
         run: |
           install -m 600 /dev/null ~/.ssh_key && printf '%s\n' "$SSH_KEY" > ~/.ssh_key
-          rsync -az --delete -e "ssh -i ~/.ssh_key -o StrictHostKeyChecking=accept-new" dist/ "$USER@$HOST:$DEST/"
+          rsync -az --delete --exclude=/.well-known/ --exclude=/cgi-bin/ -e "ssh -i ~/.ssh_key -o StrictHostKeyChecking=accept-new" dist/ "$USER@$HOST:$DEST/"
       - name: Brak konfiguracji serwera
         if: env.HAS_SECRETS != 'true'
         run: echo "Pominięto wdrożenie – brak sekretów DEPLOY_*."
