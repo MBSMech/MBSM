@@ -19,7 +19,7 @@ Portal Stowarzyszenia Morska Baza Szkoleniowa Mechelinki (MBSM). Zastępuje stro
 
 ## Technologia
 - Astro 7 (strona statyczna), treści w Markdown (content collections, `src/content.config.ts`).
-- Hosting: własny serwer stowarzyszenia (nginx), wdrożenie przez GitHub Actions + rsync (`.github/workflows/deploy.yml`).
+- Hosting: IQhost, pakiet HS50 (LiteSpeed, DirectAdmin). Przekierowania w `public/.htaccess`. Wdrożenie przez GitHub Actions + rsync (`.github/workflows/deploy.yml`).
 - Czcionki lokalnie z @fontsource (Nunito, Kaushan Script) – żadnych zewnętrznych CDN (RODO).
 - Wygląd według `docs/design/strona-glowna.png`.
 

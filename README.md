@@ -1,7 +1,7 @@
 # MBSM – nowy portal
 
 Nowa strona Stowarzyszenia Morska Baza Szkoleniowa Mechelinki, zastępująca https://mbsm.org.pl.
-Strona statyczna w [Astro](https://astro.build), polski i angielski, hostowana na serwerze stowarzyszenia.
+Strona statyczna w [Astro](https://astro.build), polski i angielski, hostowana na IQhost (LiteSpeed).
 
 ## Uruchomienie
 
@@ -19,7 +19,8 @@ Wymaga Node.js 22 (wersja w `.nvmrc`).
 - `src/views/` – szablony stron, wspólne dla obu języków. `src/pages/` – adresy URL (cienkie pliki).
 - `src/i18n/ui.ts` – teksty interfejsu, menu i adresy sekcji w obu językach.
 - `src/site.ts` – dane stowarzyszenia (adres, KRS, konto, partnerzy).
-- `deploy/` – przykładowa konfiguracja nginx z przekierowaniami ze starej strony.
+- `public/.htaccess` – konfiguracja serwera IQhost: HTTPS, przekierowania ze starej strony.
+- `deploy/` – przykładowa konfiguracja nginx (nieużywana na IQhost).
 - `.github/workflows/deploy.yml` – build przy każdym PR, wdrożenie na serwer po merge do `main`.
 - `.github/workflows/pages.yml` – tymczasowa wersja testowa na https://chris690219.github.io/mbsm/.
 

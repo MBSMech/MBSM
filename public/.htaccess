@@ -1,0 +1,35 @@
+# Konfiguracja serwera IQhost (LiteSpeed). Trafia do dist/ przy buildzie.
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+RewriteEngine On
+
+# Weryfikacja certyfikatu Let's Encrypt i strona błędu – bez przekierowań
+RewriteRule ^(\.well-known/|404\.html$) - [L]
+
+# Jeden adres: https://mbsm.org.pl (domena techniczna do testów działa bez zmian)
+RewriteCond %{HTTP_HOST} ^www\.mbsm\.org\.pl$ [NC]
+RewriteRule ^ https://mbsm.org.pl%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} ^mbsm\.org\.pl$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://mbsm.org.pl%{REQUEST_URI} [R=301,L]
+
+# Stare adresy WordPressa -> nowe (301).
+# Wpisy z /aktualnosci/<slug>/ zachowały adresy. Strony „Co robimy” (/projekty/) i /kalendarz/ też.
+RewriteRule ^aktualnosci-2/?$ /aktualnosci/ [R=301,L]
+RewriteRule ^contact/?$ /kontakt/ [R=301,L]
+RewriteRule ^(blog|tag|author)(/.*)?$ /aktualnosci/ [R=301,L]
+RewriteRule ^kalendar(/.*)?$ /kalendarz/ [R=301,L]
+RewriteRule ^ogloszenia/850/?$ /aktualnosci/pomoc-dla-7-szpitala-mw/ [R=301,L]
+RewriteRule ^(ogloszenia|morsowanie)/?$ /aktualnosci/ [R=301,L]
+RewriteRule ^(ogloszenia|morsowanie)/(.+?)/?$ /aktualnosci/$2/ [R=301,L]
+
+# Pozostałości WordPressa – usunięte na stałe (410)
+RewriteRule ^(wp-content|wp-admin)(/|$) - [G]
+RewriteRule ^wp-login\.php$ - [G]
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
