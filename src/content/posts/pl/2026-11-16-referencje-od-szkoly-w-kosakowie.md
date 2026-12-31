@@ -7,6 +7,7 @@ date: 2026-11-16
 lead: "Referencje od Szkoły w Kosakowie"
 cover: ../../../assets/posts/referencje-od-szkoly-w-kosakowie/01.jpg
 coverAlt: "Zdjęcie do wpisu: Referencje od Szkoły w Kosakowie"
+coverTop: true
 tags: ["Aktualności"]
 facebook: false
 ---

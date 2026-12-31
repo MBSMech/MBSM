@@ -69,7 +69,7 @@ const hero = Object.values(heroFiles)[0]?.default;
         {posts.map((p) => { const ev = eventForPost(p, events); return (
           <li class="news-card">
             <div class="thumb">
-              {p.data.cover ? <Image src={p.data.cover} alt={p.data.coverAlt ?? ''} width={640} /> : <span class="ph" />}
+              {p.data.cover ? <Image src={p.data.cover} alt={p.data.coverAlt ?? ''} width={640} class:list={{ top: p.data.coverTop }} /> : <span class="ph" />}
               <span class="date"><Icon name="calendar" /> <time datetime={p.data.date.toISOString()}>{p.data.date.toLocaleDateString(lang === 'pl' ? 'pl-PL' : 'en-GB', { timeZone: 'Europe/Warsaw' })}</time></span>
             </div>
             <div class="body">
@@ -178,6 +178,7 @@ const hero = Object.values(heroFiles)[0]?.default;
   .news-card { position: relative; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 2px 12px rgba(11,42,91,0.12); }
   .thumb { position: relative; aspect-ratio: 16 / 9; overflow: hidden; }
   .thumb img, .thumb .ph { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; aspect-ratio: auto; }
+  .thumb img.top { object-position: top; }
   .date { position: absolute; left: 0.75rem; bottom: 0.75rem; background: rgba(7,29,66,0.85); color: #fff; padding: 0.2rem 0.6rem; border-radius: 6px; font-weight: 700; font-size: 0.9rem; }
   .body { padding: 1rem 1.25rem 1.25rem; }
   .body h3 { margin: 0 0 0.25rem; font-size: 1.1rem; }

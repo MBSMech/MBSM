@@ -7,6 +7,7 @@ date: 2026-12-31
 lead: "We received a reference letter from the School and Preschool Complex in Mosty for our November first aid training for around 100 staff members. Thank you!"
 cover: ../../../assets/references/2026-12-31-zsp-mosty.jpg
 coverAlt: "Reference letter for Morska Baza Szkoleniowa Mechelinki dated 31 December 2026, signed by the head of the School and Preschool Complex in Mosty (in Polish)"
+coverTop: true
 tags: ["Aktualności"]
 facebook: false
 ---
