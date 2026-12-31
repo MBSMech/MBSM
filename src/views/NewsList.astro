@@ -21,7 +21,7 @@ const events = await calendarEvents(lang);
       <ul class="grid plain">
         {posts.map((p) => { const ev = eventForPost(p, events); return (
           <li class="card">
-            {p.data.cover && <Image src={p.data.cover} alt="" width={480} class="thumb" />}
+            {p.data.cover && <Image src={p.data.cover} alt="" width={480} class:list={['thumb', { top: p.data.coverTop }]} />}
             <p class="meta"><time datetime={p.data.period ? p.data.date.toISOString().slice(0, 7) : p.data.date.toISOString()}>{p.data.period ?? formatDate(p.data.date, lang)}</time></p>
             <h2 class="h3"><a href={`${route(lang, 'news')}${p.data.url}/`}>{p.data.title}</a></h2>
             <p class="lead">{p.data.lead}</p>
@@ -43,6 +43,7 @@ const events = await calendarEvents(lang);
   .plain { list-style: none; padding: 0; }
   .h3 { font-size: 1.15rem; margin: 0; }
   .thumb { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
+  .thumb.top { object-position: top; }
   .pager { display: flex; justify-content: center; align-items: center; gap: 1.5rem; margin-top: 2rem; font-weight: 700; }
   .pager a { padding: 0.6rem 1rem; border: 2px solid var(--navy); border-radius: 999px; text-decoration: none; color: var(--navy); }
   .lead { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }

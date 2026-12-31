@@ -22,6 +22,7 @@ date: 2026-10-31
 lead: "1–2 zdania. Idą na listę wpisów, do Google i na Facebooka."
 cover: ../../../assets/posts/2026-10-31-wystartowal-projekt-klub/okladka.jpg   # opcjonalnie
 coverAlt: "Dzieci w kamizelkach ratunkowych na plaży w Mechelinkach"         # wymagany, gdy jest cover
+coverTop: true                  # opcjonalnie: kafelek pokazuje górę zdjęcia (referencje, pisma – widać logotyp)
 project: klub                   # opcjonalnie: `key` projektu z src/content/projects/
 album: 2026-10-klub            # opcjonalnie: album z galerii (patrz docs/galeria.md)
 event: aktywni-lokalnie        # opcjonalnie: wydarzenie z kalendarza – ramka „Dodaj do kalendarza” (docs/kalendarz.md)

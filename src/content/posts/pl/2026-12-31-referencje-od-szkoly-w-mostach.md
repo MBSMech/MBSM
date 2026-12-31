@@ -7,6 +7,7 @@ date: 2026-12-31
 lead: "Otrzymaliśmy referencje od Zespołu Szkolno-Przedszkolnego w Mostach za listopadowe szkolenia z pierwszej pomocy dla około 100 pracowników. Serdecznie dziękujemy!"
 cover: ../../../assets/references/2026-12-31-zsp-mosty.jpg
 coverAlt: "Referencje dla Morskiej Bazy Szkoleniowej Mechelinki z 31 grudnia 2026, podpisane przez dyrekcję Zespołu Szkolno-Przedszkolnego w Mostach"
+coverTop: true
 tags: ["Aktualności"]
 facebook: false
 ---

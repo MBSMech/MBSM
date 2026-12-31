@@ -7,6 +7,7 @@ date: 2026-12-31
 lead: "Dziś otrzymaliśmy referencje od Komendanta Straży Gminnej w Kosakowie za warsztaty z pierwszej pomocy dla funkcjonariuszy. Serdecznie dziękujemy!"
 cover: ../../../assets/references/2026-12-31-straz-gminna-kosakowo.jpg
 coverAlt: "Skan referencji dla Morskiej Bazy Szkoleniowej Mechelinki z 31 grudnia 2026, podpisanych przez Komendanta Straży Gminnej w Kosakowie"
+coverTop: true
 tags: ["Aktualności"]
 facebook: false
 ---

@@ -7,6 +7,7 @@ date: 2026-12-31
 lead: "Today we received a reference letter from the Commandant of the Kosakowo Municipal Guard for our first aid workshops for its officers. Thank you!"
 cover: ../../../assets/references/2026-12-31-straz-gminna-kosakowo.jpg
 coverAlt: "Scan of a reference letter for Morska Baza Szkoleniowa Mechelinki dated 31 December 2026, signed by the Commandant of the Kosakowo Municipal Guard (in Polish)"
+coverTop: true
 tags: ["Aktualności"]
 facebook: false
 ---

@@ -24,6 +24,8 @@ const posts = defineCollection({
       lead: z.string().max(300),
       cover: image().optional(),
       coverAlt: z.string().optional(),
+      /** Na kafelku pokaż górę zdjęcia zamiast środka (pisma, referencje: widać logotyp nadawcy). */
+      coverTop: z.boolean().default(false),
       project: z.string().optional(),
       tags: z.array(z.string()).default([]),
       facebook: z.boolean().default(false),
