@@ -21,7 +21,7 @@ Pierwsze zajęcia dla osób w wieku 55+ z gminy Kosakowo startują już 16 listo
 
 Kolejny termin i kolejna grupa z [Klub Seniora w Gminie Kosakowo](https://www.facebook.com/KlubSenioraWKosakowie) jak również z [Siedziba Seniorów i współpracy z gminami partnerskimi w Rewie](https://www.facebook.com/profile.php?id=100077417555145) 30 listopada – 13 grudnia .
 
-Trzecia grupa 11–24 stycznia 2027 jest otwarta dla wszystkich mieszkańców gminy Kosakowo, którzy ukończyli 55 rok życia. Pozostało 12 wolnych miejsc.
+Trzecia grupa (9 i 16 stycznia 2027, godz. 10:00–17:00) jest otwarta dla wszystkich mieszkańców gminy Kosakowo, którzy ukończyli 55 rok życia. Pozostało 12 wolnych miejsc.
 
 Podczas siedmiu 2-godzinnych spotkań uczymy, jak rozpoznawać fałszywe SMS-y, e-maile i telefony oraz oszustwa z użyciem sztucznej inteligencji. Jak chronić hasła, dane i numer PESEL oraz jak bezpiecznie korzystać z bankowości i zakupów w internecie.
 
