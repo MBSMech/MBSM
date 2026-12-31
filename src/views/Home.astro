@@ -11,7 +11,7 @@ import { calendarEvents, eventForPost, eventHref } from '../content/calendar';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const other: Lang = lang === 'pl' ? 'en' : 'pl';
-const posts = (await postsFor(lang)).slice(0, 3);
+const posts = (await postsFor(lang)).slice(0, 4);
 const events = await calendarEvents(lang);
 const projects = (await projectsFor(lang)).filter((p) => p.data.status === 'current').slice(0, 6);
 // Projekt bez własnego zdjęcia dostaje okładkę najnowszego wpisu o nim (wpisy PL, bo EN jest mniej).
@@ -171,7 +171,10 @@ const hero = Object.values(heroFiles)[0]?.default;
   .go { flex: none; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: #fff; color: var(--navy); }
   .tile:hover .go, .tile:focus-visible .go { background: var(--orange); color: #fff; }
   .news-head { margin-top: 3rem; }
-  .news { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
+  /* 4 wpisy: układ 1, 2 lub 4 kolumny, żeby w rzędzie nie zostawało puste miejsce. */
+  .news { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 40rem) { .news { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 64rem) { .news { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
   .news-card { position: relative; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 2px 12px rgba(11,42,91,0.12); }
   .thumb { position: relative; aspect-ratio: 16 / 9; overflow: hidden; }
   .thumb img, .thumb .ph { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; aspect-ratio: auto; }
