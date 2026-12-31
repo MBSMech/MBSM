@@ -62,21 +62,6 @@ const hero = Object.values(heroFiles)[0]?.default;
   <section class="section waves">
     <div class="container">
       <div class="heading">
-        <h2>{t(lang, 'home.projects')}</h2>
-        <a href={route(lang, 'projects')}>{t(lang, 'home.allProjects')} <Icon name="arrow" /></a>
-      </div>
-      <ul class="tiles plain">
-        {projects.map((p) => (
-          <li>
-            <a class="tile" href={`${route(lang, 'projects')}${p.data.url}/`}>
-              {(p.data.cover ?? coverFor(p.data.key)) ? <Image src={(p.data.cover ?? coverFor(p.data.key))!} alt="" width={480} densities={[1, 2]} /> : <span class="ph" />}
-              <span class="tile-label">{p.data.short ?? p.data.title}<span class="go"><Icon name="arrow" /></span></span>
-            </a>
-          </li>
-        ))}
-      </ul>
-
-      <div class="heading news-head">
         <h2>{t(lang, 'home.news')}</h2>
         <a href={route(lang, 'news')}>{t(lang, 'home.allNews')} <Icon name="arrow" /></a>
       </div>
@@ -95,6 +80,21 @@ const hero = Object.values(heroFiles)[0]?.default;
             </div>
           </li>
         ); })}
+      </ul>
+
+      <div class="heading projects-head">
+        <h2>{t(lang, 'home.projects')}</h2>
+        <a href={route(lang, 'projects')}>{t(lang, 'home.allProjects')} <Icon name="arrow" /></a>
+      </div>
+      <ul class="tiles plain">
+        {projects.map((p) => (
+          <li>
+            <a class="tile" href={`${route(lang, 'projects')}${p.data.url}/`}>
+              {(p.data.cover ?? coverFor(p.data.key)) ? <Image src={(p.data.cover ?? coverFor(p.data.key))!} alt="" width={480} densities={[1, 2]} /> : <span class="ph" />}
+              <span class="tile-label">{p.data.short ?? p.data.title}<span class="go"><Icon name="arrow" /></span></span>
+            </a>
+          </li>
+        ))}
       </ul>
     </div>
   </section>
@@ -170,7 +170,7 @@ const hero = Object.values(heroFiles)[0]?.default;
   .tile-label { position: absolute; inset: auto 0 0 0; display: flex; justify-content: space-between; align-items: end; gap: 0.5rem; padding: 2rem 0.75rem 0.75rem; font-weight: 800; font-size: clamp(0.85rem, 2.5vw, 1rem); line-height: 1.2; background: linear-gradient(transparent, rgba(7,29,66,0.9)); }
   .go { flex: none; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: #fff; color: var(--navy); }
   .tile:hover .go, .tile:focus-visible .go { background: var(--orange); color: #fff; }
-  .news-head { margin-top: 3rem; }
+  .projects-head { margin-top: 3rem; }
   /* 4 wpisy: układ 1, 2 lub 4 kolumny, żeby w rzędzie nie zostawało puste miejsce. */
   .news { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); }
   @media (min-width: 40rem) { .news { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
