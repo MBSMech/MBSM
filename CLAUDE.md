@@ -27,7 +27,7 @@ Portal Stowarzyszenia Morska Baza Szkoleniowa Mechelinki (MBSM). Zastępuje stro
 - Treść PL i EN to osobne pliki w `pl/` i `en/`, połączone polem `key`. Adres strony z pola `url` (nie `slug`).
 - Nowe teksty interfejsu dodawaj do `src/i18n/ui.ts` w obu językach.
 - Dane organizacji tylko w `src/site.ts`.
-- Linki wewnętrzne zawsze przez `route()` lub `asset()` z `src/i18n/ui.ts` (obsługa prefiksu, np. /mbsm/ na GitHub Pages).
+- Linki wewnętrzne zawsze przez `route()` lub `asset()` z `src/i18n/ui.ts` (obsługa prefiksu, np. /MBSM/ na GitHub Pages).
 - Przed commitem: `npm run build` musi przejść.
 - Wpisy: patrz `docs/dodawanie-wpisow.md`. Galeria (albumy, tagi, powiązania z wpisami): `docs/galeria.md`. Kalendarz (pola wydarzenia, „Dodaj do kalendarza”): `docs/kalendarz.md`.
 
