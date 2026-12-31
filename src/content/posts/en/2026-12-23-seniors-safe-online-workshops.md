@@ -4,7 +4,7 @@ key: warsztaty-seniorzy-bezpieczni-w-sieci-2027-01
 url: seniors-safe-online-workshops-january-2027
 title: "Join our free “Seniors – Safe Online” workshops!"
 date: 2026-12-23
-lead: "The next group runs from 11 to 24 January 2027. The workshops are open to all residents of the Kosakowo municipality aged 55 and over. Only a few places are left."
+lead: "The next group meets on 9 and 16 January 2027, 10:00–17:00. The workshops are open to all residents of the Kosakowo municipality aged 55 and over. Only a few places are left."
 cover: ../../../assets/posts/2026-12-23-warsztaty-seniorzy-bezpieczni-w-sieci/okladka.jpg
 coverAlt: "Older adults sit at white tables arranged in a U shape, listening to the instructor. Handouts, mugs and phones lie on the tables."
 tags: ["Aktualności", "Seniorzy"]
@@ -14,9 +14,12 @@ facebook: false
 
 Join our free **“Seniors – Safe Online”** workshops (“Seniorzy – bezpieczni w sieci”)!
 
-The next group starts on **11 January** and finishes on **24 January 2027**. The workshops are open to all residents of the Kosakowo municipality aged 55 and over. Only a few places are left.
+The next group meets on **9 January** and **16 January 2027**. The workshops are open to all residents of the Kosakowo municipality aged 55 and over. Only a few places are left.
 
-Over seven 2-hour sessions we teach:
+**Where:** MBSMechelinki, ul. Nadmorska 36, Mechelinki  
+**Time:** 10:00–17:00
+
+Over two six-hour sessions we teach:
 
 - how to recognise fake text messages, e-mails and phone calls, as well as scams that use artificial intelligence,
 - how to protect your passwords, personal data and PESEL number,

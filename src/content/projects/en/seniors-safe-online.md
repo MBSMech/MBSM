@@ -4,7 +4,7 @@ key: seniors-safe-online
 url: seniors-safe-online
 title: "Seniors – Safe Online"
 short: "Seniors – Safe Online"
-summary: "Free cybersecurity workshops for older residents of the Kosakowo municipality. Seven practical sessions for each group."
+summary: "Free cybersecurity workshops for older residents of the Kosakowo municipality. Practical sessions for each group."
 cover: ../../../assets/projects/seniorzy-bezpieczni-w-sieci.jpg
 coverAlt: "Older adults sit at white tables, listening to the instructor. Handouts, mugs and phones lie on the tables."
 status: current
@@ -16,7 +16,7 @@ order: 1
 
 The internet does not have to be scary. It can simply be another friendly tool that we know how to use safely. That is what we show older residents of the Kosakowo municipality in our practical cybersecurity workshops, “Seniorzy – bezpieczni w sieci”.
 
-Each group completes a full cycle of 7 sessions. The first, made up of members of the Self-Help Club (Klub Samopomocy) in Kosakowo, has already finished the whole course. A second group then started its sessions.
+Each group completes the full training course. The first, made up of members of the Self-Help Club (Klub Samopomocy) in Kosakowo, has already finished it. A second group then started its sessions.
 
 ## What we teach
 
@@ -28,9 +28,9 @@ Each group completes a full cycle of 7 sessions. The first, made up of members o
 - Using e-mail, messaging apps and the cloud safely.
 - Using artificial intelligence safely and responsibly.
 
-## Next group: 11–24 January 2027
+## Next group: 9 and 16 January 2027
 
-The workshops are free and open to all residents of the Kosakowo municipality aged 55 and over. See the post [Join our free workshops](../../news/seniors-safe-online-workshops-january-2027/) for details, and book your place with the [registration form](../../calendar/seniors-safe-online-workshops-january-2027/signup/).
+We meet from 10:00 to 17:00 at the MBSM base, ul. Nadmorska 36, Mechelinki. The workshops are free and open to all residents of the Kosakowo municipality aged 55 and over. See the post [Join our free workshops](../../news/seniors-safe-online-workshops-january-2027/) for details, and book your place with the [registration form](../../calendar/seniors-safe-online-workshops-january-2027/signup/).
 
 ## Project and funding information
 
