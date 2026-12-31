@@ -1,5 +1,6 @@
 import type { ImageMetadata } from 'astro';
 import refSzkolaKosakowo from './assets/references/2026-11-szkola-podstawowa-kosakowo.jpg';
+import refStrazGminna from './assets/references/2026-12-31-straz-gminna-kosakowo.jpg';
 import refGops from './assets/references/2026-12-gops-kosakowo.jpg';
 import refSad from './assets/references/2026-12-sad-rejonowy-gdansk-polnoc.jpg';
 import refKlub from './assets/references/2026-08-klub-samopomocy-kosakowo.jpg';
@@ -57,6 +58,19 @@ export interface Reference {
 
 /** Referencje, podziękowania i wyróżnienia. Strona sama układa je po dacie, od najnowszych. */
 export const references: Reference[] = [
+  {
+    image: refStrazGminna,
+    date: '2026-12-31',
+    from: { pl: 'Straż Gminna Kosakowo', en: 'Kosakowo Municipal Guard' },
+    text: {
+      pl: '„Osoby prowadzące warsztaty wykazały się odpowiednim przygotowaniem merytorycznym i praktycznym, a przekazywana wiedza była przedstawiana w sposób zrozumiały i dostosowany do specyfiki służby”.',
+      en: '“The workshop instructors demonstrated sound theoretical and practical preparation, and the knowledge was presented in a clear way, adapted to the specific nature of our service.”',
+    },
+    alt: {
+      pl: 'Skan referencji ze Straży Gminnej w Kosakowie za warsztaty z pierwszej pomocy dla funkcjonariuszy',
+      en: 'Scan of a reference letter from the Kosakowo Municipal Guard for first aid workshops for its officers (in Polish)',
+    },
+  },
   {
     image: refGops,
     date: '2026-12-22',
