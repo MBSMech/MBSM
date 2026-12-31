@@ -1,5 +1,6 @@
 import type { ImageMetadata } from 'astro';
 import refSzkolaKosakowo from './assets/references/2026-11-szkola-podstawowa-kosakowo.jpg';
+import refMosty2026 from './assets/references/2026-12-31-zsp-mosty.jpg';
 import refStrazGminna from './assets/references/2026-12-31-straz-gminna-kosakowo.jpg';
 import refGops from './assets/references/2026-12-gops-kosakowo.jpg';
 import refSad from './assets/references/2026-12-sad-rejonowy-gdansk-polnoc.jpg';
@@ -58,6 +59,19 @@ export interface Reference {
 
 /** Referencje, podziękowania i wyróżnienia. Strona sama układa je po dacie, od najnowszych. */
 export const references: Reference[] = [
+  {
+    image: refMosty2026,
+    date: '2026-12-31',
+    from: { pl: 'Zespół Szkolno-Przedszkolny w Mostach', en: 'School and Preschool Complex in Mosty' },
+    text: {
+      pl: '„Zdecydowanie polecam Stowarzyszenie Morska Baza Szkoleniowa Mechelinki placówkom oświatowym i innym instytucjom poszukującym kompetentnego partnera w zakresie szkoleń z pierwszej pomocy”.',
+      en: '“I strongly recommend the Morska Baza Szkoleniowa Mechelinki Association to schools and other institutions looking for a competent partner in first aid training.”',
+    },
+    alt: {
+      pl: 'Referencje z Zespołu Szkolno-Przedszkolnego w Mostach za szkolenia z pierwszej pomocy dla kadry',
+      en: 'Reference letter from the School and Preschool Complex in Mosty for first aid training for its staff (in Polish)',
+    },
+  },
   {
     image: refStrazGminna,
     date: '2026-12-31',
