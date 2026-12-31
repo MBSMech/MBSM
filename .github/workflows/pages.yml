@@ -1,6 +1,6 @@
 name: Wersja testowa (GitHub Pages)
 
-# Tymczasowy podgląd do czasu wyboru serwera: https://chris690219.github.io/mbsm/
+# Tymczasowy podgląd do czasu wyboru serwera: https://mbsmech.github.io/MBSM/
 # Wymaga jednorazowo: Settings → Pages → Source: GitHub Actions.
 
 on:
@@ -29,8 +29,8 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          SITE_URL: https://chris690219.github.io
-          BASE_PATH: /mbsm
+          SITE_URL: https://mbsmech.github.io
+          BASE_PATH: /MBSM # wielkość liter jak w nazwie repozytorium
           PUBLIC_NOINDEX: 'true'
       - uses: actions/upload-pages-artifact@v3
         with:
