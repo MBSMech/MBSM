@@ -1,15 +1,15 @@
 ---
-// Lista plików PDF w folderze (strona „O nas”, strony szkoleń).
+// Lista plików w folderze (strona „O nas”, strony szkoleń, „Materiały”).
 import type { Lang } from '../i18n/ui';
-interface Props { files: { href: string; label: string }[]; lang: Lang }
+interface Props { files: { href: string; label: string; /** Rodzaj na ikonie, domyślnie PDF. */ type?: string; /** Dopisek w nawiasie, np. „PDF, 1,2 MB”. */ note?: string }[]; lang: Lang }
 const { files, lang } = Astro.props;
 const pdf = lang === 'pl' ? 'PDF' : 'PDF, in Polish';
 ---
 <ul class="plain files">
   {files.map((d) => (
     <li><a href={d.href}>
-      <svg viewBox="0 0 32 40" aria-hidden="true" focusable="false"><path d="M3 2h18l8 8v28H3z" fill="#fff" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" /><path d="M21 2v8h8" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" /><rect y="19" width="26" height="12" rx="2" fill="#b91c1c" /><text x="13" y="28.2" text-anchor="middle" font-size="9" font-weight="800" fill="#fff" font-family="Arial, sans-serif">PDF</text></svg>
-      <span>{d.label} <small>({pdf})</small></span>
+      <svg viewBox="0 0 32 40" aria-hidden="true" focusable="false"><path d="M3 2h18l8 8v28H3z" fill="#fff" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" /><path d="M21 2v8h8" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round" /><rect y="19" width="26" height="12" rx="2" fill="#b91c1c" /><text x="13" y="28.2" text-anchor="middle" font-size="9" font-weight="800" fill="#fff" font-family="Arial, sans-serif">{d.type ?? 'PDF'}</text></svg>
+      <span>{d.label} <small>({d.note ?? pdf})</small></span>
     </a></li>
   ))}
 </ul>
@@ -18,5 +18,5 @@ const pdf = lang === 'pl' ? 'PDF' : 'PDF, in Polish';
   .files a { display: flex; align-items: center; gap: 0.85rem; padding: 0.55rem 0.75rem; border-radius: 8px; font-weight: 700; color: var(--navy); }
   .files a:hover { background: var(--sky); }
   .files svg { width: 1.9rem; flex: none; }
-  .files small { font-weight: 400; color: var(--muted); }
+  .files small { white-space: nowrap; font-weight: 400; color: var(--muted); }
 </style>

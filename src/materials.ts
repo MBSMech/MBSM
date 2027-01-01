@@ -1,0 +1,27 @@
+type Text = { pl: string; en: string };
+
+export interface Material {
+  /** Plik: public/dokumenty/<file> */
+  file: string;
+  label: Text;
+  /** Angielska wersja pliku, jeśli jest. Bez niej strona EN podaje polski plik z dopiskiem „in Polish”. */
+  fileEn?: string;
+}
+
+export interface MaterialSection {
+  /** Kotwica w adresie: /materialy/#<id> */
+  id: string;
+  title: Text;
+  color: 'navy' | 'orange' | 'blue';
+  icon: 'people' | 'swim' | 'aid' | 'report';
+  files: Material[];
+}
+
+/** Działy strony „Materiały do pobrania”. Jak dodać plik lub dział: docs/materialy.md */
+export const materialSections: MaterialSection[] = [
+  { id: 'seniorzy', title: { pl: 'Dla seniorów', en: 'For seniors' }, color: 'navy', icon: 'people', files: [
+    { file: 'seniorzy-bezpieczni-w-sieci-skrypt.pdf', label: { pl: 'Seniorzy – bezpieczni w sieci (skrypt)', en: 'Seniors – safe online (course handbook)' } },
+  ] },
+  { id: 'rodzice', title: { pl: 'Dla rodziców: bezpieczne dzieci nad wodą', en: 'For parents: keeping children safe near water' }, color: 'blue', icon: 'swim', files: [] },
+  { id: 'pierwsza-pomoc', title: { pl: 'Pierwsza pomoc', en: 'First aid' }, color: 'orange', icon: 'aid', files: [] },
+];
