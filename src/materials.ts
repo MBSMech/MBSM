@@ -35,5 +35,11 @@ export const materialSections: MaterialSection[] = [
       source: { pl: 'Ministerstwo Sportu i Turystyki', en: 'Ministry of Sport and Tourism of Poland' },
     },
   ] },
-  { id: 'pierwsza-pomoc', title: { pl: 'Pierwsza pomoc', en: 'First aid' }, color: 'orange', icon: 'aid', files: [] },
+  { id: 'pierwsza-pomoc', title: { pl: 'Pierwsza pomoc', en: 'First aid' }, color: 'orange', icon: 'aid', files: [
+    {
+      url: 'https://pacjent.gov.pl/print/pdf/node/4416',
+      label: { pl: 'Pierwsza pomoc to Twój obowiązek', en: 'First aid is your duty' },
+      source: { pl: 'Narodowy Fundusz Zdrowia', en: 'National Health Fund of Poland (NFZ)' },
+    },
+  ] },
 ];
