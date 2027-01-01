@@ -6,6 +6,8 @@ export interface Material {
   label: Text;
   /** Angielska wersja pliku, jeśli jest. Bez niej strona EN podaje polski plik z dopiskiem „in Polish”. */
   fileEn?: string;
+  /** Autorzy opracowania, np. „Jan Kowalski, Anna Nowak”. */
+  authors?: string;
 }
 
 export interface MaterialSection {
@@ -20,7 +22,7 @@ export interface MaterialSection {
 /** Działy strony „Materiały do pobrania”. Jak dodać plik lub dział: docs/materialy.md */
 export const materialSections: MaterialSection[] = [
   { id: 'seniorzy', title: { pl: 'Dla seniorów', en: 'For seniors' }, color: 'navy', icon: 'people', files: [
-    { file: 'seniorzy-bezpieczni-w-sieci-skrypt.pdf', label: { pl: 'Seniorzy – bezpieczni w sieci (skrypt)', en: 'Seniors – safe online (course handbook)' } },
+    { file: 'seniorzy-bezpieczni-w-sieci-skrypt.pdf', label: { pl: 'Seniorzy – bezpieczni w sieci (skrypt)', en: 'Seniors – safe online (course handbook)' }, authors: 'Anna Żynda, Arkadiusz Żynda' },
   ] },
   { id: 'rodzice', title: { pl: 'Dla rodziców: bezpieczne dzieci nad wodą', en: 'For parents: keeping children safe near water' }, color: 'blue', icon: 'swim', files: [] },
   { id: 'pierwsza-pomoc', title: { pl: 'Pierwsza pomoc', en: 'First aid' }, color: 'orange', icon: 'aid', files: [] },

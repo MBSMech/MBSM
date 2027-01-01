@@ -21,7 +21,7 @@ function toFile(m: Material) {
   const file = lang === 'en' && m.fileEn ? m.fileEn : m.file;
   const type = extname(file).slice(1).toUpperCase();
   const inPolish = lang === 'en' && !m.fileEn ? ', in Polish' : '';
-  return { href: asset(`/dokumenty/${file}`), label: m.label[lang], type, note: `${type}, ${size(file)}${inPolish}` };
+  return { href: asset(`/dokumenty/${file}`), label: m.label[lang], type, by: m.authors && `${t(lang, 'materials.authors')}: ${m.authors}`, note: `${type}, ${size(file)}${inPolish}` };
 }
 ---
 <Base lang={lang} title={t(lang, 'materials.title')} description={t(lang, 'materials.intro')} altHref={route(other, 'materials')}>
