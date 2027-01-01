@@ -4,7 +4,7 @@ Strona `/materialy/` (EN: `/en/resources/`) pokazuje działy jako rozwijane fold
 
 ## Nowy plik
 1. Plik (najlepiej PDF, do ok. 3 MB) zapisz w `public/dokumenty/`. Nazwa: małe litery, bez polskich znaków i spacji, np. `bezpieczne-dzieci-nad-woda.pdf`.
-2. W `src/materials.ts` dopisz go w `files` właściwego działu: `{ file: 'bezpieczne-dzieci-nad-woda.pdf', label: { pl: '…', en: '…' } }`. Jest angielska wersja pliku? Dodaj `fileEn`.
+2. W `src/materials.ts` dopisz go w `files` właściwego działu: `{ file: 'bezpieczne-dzieci-nad-woda.pdf', label: { pl: '…', en: '…' } }`. Jest angielska wersja pliku? Dodaj `fileEn`. Autorzy: pole `authors`, pod nazwą pojawi się „Opracowanie: …”.
 
 Rodzaj i rozmiar pliku oraz liczba dokumentów ustalają się same. Dział bez plików ma napis „W przygotowaniu”.
 
