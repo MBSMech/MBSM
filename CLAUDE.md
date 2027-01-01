@@ -36,6 +36,7 @@ Portal Stowarzyszenia Morska Baza Szkoleniowa Mechelinki (MBSM). Zastępuje stro
 - docs/dodawanie-wpisow.md – jak dodać wpis.
 - docs/galeria.md – jak dodać album i jak łączy się z wpisami/wydarzeniami.
 - docs/dokumenty-i-referencje.md – jak dodać sprawozdanie lub referencje (foldery na stronie „O nas”).
+- docs/materialy.md – jak dodać plik lub dział na stronie „Materiały do pobrania”.
 - docs/kalendarz.md – jak dodać wydarzenie (pola, powtarzanie, .ics).
 - docs/zapisy.md – formularz zapisów na zajęcia (Arkusz Google + Apps Script, limit miejsc).
 

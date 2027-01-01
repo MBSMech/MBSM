@@ -1,0 +1,53 @@
+---
+import { statSync } from 'node:fs';
+import { extname, join } from 'node:path';
+import Base from '../layouts/Base.astro';
+import Folder from '../components/Folder.astro';
+import FileList from '../components/FileList.astro';
+import { t, route, asset, docsLabel, type Lang } from '../i18n/ui';
+import { materialSections, type Material } from '../materials';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const other: Lang = lang === 'pl' ? 'en' : 'pl';
+
+/** Rozmiar pliku do pokazania przy linku. Gdy pliku brakuje, build się zatrzyma. */
+function size(file: string): string {
+  const bytes = statSync(join(process.cwd(), 'public', 'dokumenty', file)).size;
+  const mb = bytes / 1024 / 1024;
+  if (mb < 0.1) return `${Math.max(1, Math.round(bytes / 1024))} KB`;
+  return `${mb.toLocaleString(lang === 'pl' ? 'pl-PL' : 'en-GB', { maximumFractionDigits: 1 })} MB`;
+}
+function toFile(m: Material) {
+  const file = lang === 'en' && m.fileEn ? m.fileEn : m.file;
+  const type = extname(file).slice(1).toUpperCase();
+  const inPolish = lang === 'en' && !m.fileEn ? ', in Polish' : '';
+  return { href: asset(`/dokumenty/${file}`), label: m.label[lang], type, note: `${type}, ${size(file)}${inPolish}` };
+}
+---
+<Base lang={lang} title={t(lang, 'materials.title')} description={t(lang, 'materials.intro')} altHref={route(other, 'materials')}>
+  <div class="container section">
+    <h1>{t(lang, 'materials.title')}</h1>
+    <p>{t(lang, 'materials.intro')} {t(lang, 'materials.hint')}</p>
+    <div class="folders">
+      {materialSections.map((s) => (
+        <Folder id={s.id} heading="h2" title={s.title[lang]} color={s.color} icon={s.icon}
+          count={s.files.length ? docsLabel(s.files.length, lang) : t(lang, 'materials.soon')}>
+          {s.files.length ? <FileList files={s.files.map(toFile)} lang={lang} /> : <p class="soon">{t(lang, 'materials.soonText')}</p>}
+        </Folder>
+      ))}
+    </div>
+  </div>
+</Base>
+<style>
+  .folders { display: grid; gap: 1.5rem; margin-top: 2rem; }
+  .soon { margin: 0; }
+</style>
+<script>
+  // Link z kotwicą (np. ze strony głównej) od razu otwiera właściwy folder.
+  const openFromHash = () => {
+    const el = document.getElementById(location.hash.slice(1));
+    if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView(); }
+  };
+  openFromHash();
+  addEventListener('hashchange', openFromHash);
+</script>
