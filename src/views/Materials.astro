@@ -18,10 +18,13 @@ function size(file: string): string {
   return `${mb.toLocaleString(lang === 'pl' ? 'pl-PL' : 'en-GB', { maximumFractionDigits: 1 })} MB`;
 }
 function toFile(m: Material) {
+  const by = [m.authors && `${t(lang, 'materials.authors')}: ${m.authors}`, m.source && `${t(lang, 'materials.source')}: ${m.source[lang]}`].filter(Boolean).join('. ') || undefined;
+  if (m.url) return { href: m.url, label: m.label[lang], by, note: `PDF, ${new URL(m.url).hostname.replace('www.', '')}${lang === 'en' ? ', in Polish' : ''}` };
+  if (!m.file) throw new Error(`Materiał „${m.label.pl}” nie ma pola file ani url.`);
   const file = lang === 'en' && m.fileEn ? m.fileEn : m.file;
   const type = extname(file).slice(1).toUpperCase();
   const inPolish = lang === 'en' && !m.fileEn ? ', in Polish' : '';
-  return { href: asset(`/dokumenty/${file}`), label: m.label[lang], type, by: m.authors && `${t(lang, 'materials.authors')}: ${m.authors}`, note: `${type}, ${size(file)}${inPolish}` };
+  return { href: asset(`/dokumenty/${file}`), label: m.label[lang], type, by, note: `${type}, ${size(file)}${inPolish}` };
 }
 ---
 <Base lang={lang} title={t(lang, 'materials.title')} description={t(lang, 'materials.intro')} altHref={route(other, 'materials')}>
