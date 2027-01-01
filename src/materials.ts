@@ -19,7 +19,9 @@ export interface MaterialSection {
 
 /** Działy strony „Materiały do pobrania”. Jak dodać plik lub dział: docs/materialy.md */
 export const materialSections: MaterialSection[] = [
-  { id: 'seniorzy', title: { pl: 'Dla seniorów', en: 'For seniors' }, color: 'navy', icon: 'people', files: [] },
+  { id: 'seniorzy', title: { pl: 'Dla seniorów', en: 'For seniors' }, color: 'navy', icon: 'people', files: [
+    { file: 'seniorzy-bezpieczni-w-sieci-skrypt.pdf', label: { pl: 'Seniorzy – bezpieczni w sieci (skrypt)', en: 'Seniors – safe online (course handbook)' } },
+  ] },
   { id: 'rodzice', title: { pl: 'Dla rodziców: bezpieczne dzieci nad wodą', en: 'For parents: keeping children safe near water' }, color: 'blue', icon: 'swim', files: [] },
   { id: 'pierwsza-pomoc', title: { pl: 'Pierwsza pomoc', en: 'First aid' }, color: 'orange', icon: 'aid', files: [] },
 ];
